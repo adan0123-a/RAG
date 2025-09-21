@@ -1,0 +1,6 @@
+chromadb
+langchain-community
+sentence-transformers
+langchain_groq
+PyMuPDF
+gradio
